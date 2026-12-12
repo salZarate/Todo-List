@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href= "style.css">
+    <title>To-Do-List</title>
+</head>
+<body>
+    <div id="main">
+        <div id="left-side">
+            <a href ="index.html"> <img src="images/Notepad.png" width="60"><p>To-Do-List</p></a>
+            <a href ="calendar.html"> <img src="images/calendar.png" width="60"><p>Calendar</p></a>
+            <a href ="paint.html"> <img src="images/Paint.png" width="60"><p>Paint</p></a>
+            <a href ="notes.html"> <img src="images/Journal Note.png" width="60"><p>Notes</p></a>
+        </div>
+        <div id="right-side">
+            <div id="window">
+                <div id = "window-bar">
+                    <span><img src="images/Notepad.png" style="height: 30px;"> 
+                        <span style="border-bottom:20px;">To-Do-List</span>
+                        
+                    </span>
+                </div>
+                    <div class = "window-content">
+                        <div id="header">To-Do-List</div>
+                        <div class="stat-container">
+                            <div class="details">
+                                <h3>Task(s):</h3>
+                            </div>
+                            <div class="stats-number">
+                                <p id="numbers">0/0</p>
+                            </div>
+                        </div>
+                        <form class="input-area">
+                            <label for="task-input">add:</label>
+                            <input  id="task-input" type="text" placeholder="Add a new task...">
+                            <button id="add-task-btn" type="button"><img src="images/Add.png" width="20"></button>
+                        </form>
+                        <hr>
+                        <div class="to-do-container">
+                            <ul id="task-list">
+                            </ul>
+                            <p class = 'if-empty'>No task yet...</p>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

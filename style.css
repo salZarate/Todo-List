@@ -1,0 +1,185 @@
+@font-face {
+    font-family: 'PixeltaRegular';
+    src: url(PixeltaRegular-lxoDw.ttf);
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: PixeltaRegular;
+    min-height: 100vh;
+    background: url("images/win-xp-bg.jpg")
+    no-repeat center center/cover;
+}
+#main{
+    display: grid;
+    grid-template-columns:0.2fr 1.7fr;
+    gap: 5em;
+}
+#left-side{
+    padding: 1px;
+    text-align: center;
+}
+#left-side a{
+    color: white;
+    text-decoration: none;
+    text-shadow:1px 1px black;
+}
+#rigth-side{
+    padding: 1px;
+    text-align: center;
+}
+#window{
+    text-align: center;
+    background-color: rgba(217, 217, 217, 1);
+    border: 8px outset #0012ca;
+    border-radius: 29px;
+    width: 600px;
+    height: 700px;
+    font-size: 20px;
+}
+#window-bar{
+    text-align: left;
+    background: linear-gradient(180deg, #0997ff, #0053ee 8%, #0012ca 40%, #06f 88%, #06f 93%, #0012ca 95%, #0012ca 96%, #003dd7);
+    padding: 9px 9px 3px;
+    border: 1px outset #0012ca;
+    border-radius: 20px 20px 0px 0px;
+    max-height: 30px;
+    color: white;
+    text-shadow: 1px 1px #0f1089;
+}
+#ui-buttons{
+    top: 6px;
+    right: 9px;
+    display: flex;
+    gap: 4px;
+}
+.window-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.window-content hr{
+    width: 95%;   
+}
+#header{
+    color: white;
+    background: linear-gradient(90deg,rgb(209, 189, 255) 0%, rgba(89, 71, 255, 1) 50%, rgba(209, 189, 255) 100%);
+    width: 400px;
+    height: 50px;
+    font-size: 50px;
+    padding: 1px;
+    margin: 10px auto;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+#add-task-btn{
+    background-color: rgba(217, 217, 217, 1);
+    border: none;
+    padding: 0px;
+}
+.stat-container{
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 30%;
+}
+#numbers{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+.if-empty{
+    color: gray;
+    text-align: center;
+}
+.input-area{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    width: 70%;
+}
+.input-area input{
+    flex: 1;
+    padding: 5px 9px;
+}
+.input-area button:hover{
+    transform: scale(1.2);
+    opacity: 80%;
+    cursor: pointer;
+}
+.to-do-container{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#task-list li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(192, 192, 192, 1);
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    margin-right: 20px;
+    font-size: 20px;
+    position: relative;
+    transition: box-shadow 0.2 ease;
+}
+#task-list li:hover{
+    box-shadow: 0 0 2px rgb(0, 0, 0.1);
+    transform: scale(1.05);
+}
+#task-list li .checkbox{
+    min-width: 20px;
+    height: 20px;
+    background-color: rgba(217, 217, 217, 1);
+    border: 1px rgb(167, 167, 167) solid;
+    border-radius: 50%;
+    appearance: none;
+    cursor: pointer;
+    transition: all 0.2 ease;
+}
+#task-list li .checkbox:checked{
+    background-color:rgb(73, 72, 72) ;
+    transform: scale(1.1);
+}
+#task-list li .checkbox::before{
+    color: rgba(217, 217, 217, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:1 rem; 
+}
+#task-list li span {
+    flex: 1;
+    margin-left: 15px;
+    min-width: 0;
+    word-wrap: break-word;
+    word-break: break-word;
+}
+#task-list li.completed span{
+    text-decoration: 2px line-through #fff;
+    color: rgb(36, 36, 36);
+}
+.task-button{
+    display: flex;
+    margin-right: auto;
+}
+.task-button button{
+    background: rgba(217, 217, 217, 1);
+    border: 1px rgb(167, 167, 167) solid;
+    border-radius: 10%;
+    margin-left: 200px;
+    width: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.task-button button:hover{
+    transform: scale(1.2);
+    box-shadow: 0 0 2px rgb(0, 0, 0.1);
+}
